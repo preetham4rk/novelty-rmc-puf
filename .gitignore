@@ -1,0 +1,21 @@
+# Vivado temporary & build artifacts
+.Xil/
+xsim.dir/
+vivado_project/*.cache/
+vivado_project/*.hw/
+vivado_project/*.ip_user_files/
+vivado_project/*.runs/
+vivado_project/*.sim/
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+
+# Python & OS temporary files
+__pycache__/
+*.pyc
+*.npz
+~$*.xlsx
+.DS_Store
+Thumbs.db
