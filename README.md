@@ -4,6 +4,17 @@
 
 ---
 
+## Visual Architecture & Key Results
+
+| 2-D Toroidal Markov State Space (64×64) | Proposed Novelty RMC-PUF Architecture |
+| :---: | :---: |
+| ![2-D Toroidal State Space](reports/fig_5_2d_torus.png) | ![Proposed Novelty Architecture](reports/fig_6_novelty_architecture.png) |
+
+### Machine Learning Attack Resilience (~50% Random Guess)
+![ML Modeling Attack Comparison](reports/fig_ml_attack_comparison.png)
+
+---
+
 ## 1. Executive Summary & Architectural Overview
 
 This project implements the **Novelty Recursive Markov Chain PUF (Novelty RMC-PUF)**, introducing three major architectural and mathematical innovations beyond the foundational IEEE TVLSI 2026 work by Huang *et al.*:
